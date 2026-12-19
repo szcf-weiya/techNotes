@@ -770,7 +770,13 @@ $ journalctl --list-boots
 $ journalctl -b-1
 ```
 
-see also: [:link:](https://askubuntu.com/questions/765315/how-to-find-previous-boot-log-after-ubuntu-16-04-restarts)
+## `kill`
+
+```
+for i in {701..900}; do kill -TERM "%$i"; done
+```
+
+- `%`: 使用 bash 的job id，用途可以是在一个新开的bash里面，先运行了很多后台任务，后续想kill掉一些。
 
 ## `ln`
 
